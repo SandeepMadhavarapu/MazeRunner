@@ -1,9 +1,11 @@
 # 🌀 MazeRunner
 
 <!-- atlas:overview -->
-![Depth-first generation / A-star / path](docs/overview-flow.svg)
+![A star solution traced through a 28 by 13 maze](docs/walkthrough.gif)
 
-[**Project guide ↗**](https://sandeepmadhavarapu.github.io/SandeepMadhavarapu/atlas/#0/14) · [Evidence](README.md) · [Other projects](https://sandeepmadhavarapu.github.io/SandeepMadhavarapu/atlas/)
+The animation traces the final route from the Java A* solver. Run the generator with seed `2027` on a 13-row, 28-column grid to reproduce this maze.
+
+[**Project guide ↗**](https://sandeepmadhavarapu.github.io/SandeepMadhavarapu/atlas/#0/14) · [A* solver](MazeSolver.java) · [Other projects](https://sandeepmadhavarapu.github.io/SandeepMadhavarapu/atlas/)
 
 <details>
 <summary>Find a path through a generated maze.</summary>
@@ -60,7 +62,7 @@ A terminal-based maze generator and pathfinder written in pure Java — no exter
 
 ```bash
 # Clone and enter the directory
-git clone https://github.com/your-username/MazeRunner.git
+git clone https://github.com/SandeepMadhavarapu/MazeRunner.git
 cd MazeRunner
 
 # Compile (Java 11+)
