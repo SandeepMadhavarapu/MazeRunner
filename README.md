@@ -1,5 +1,26 @@
 # 🌀 MazeRunner
 
+<!-- atlas:overview -->
+![Depth-first generation / A-star / path](docs/overview-flow.svg)
+
+[**Project guide ↗**](https://sandeepmadhavarapu.github.io/SandeepMadhavarapu/atlas/#0/14) · [Evidence](README.md) · [Other projects](https://sandeepmadhavarapu.github.io/SandeepMadhavarapu/atlas/)
+
+<details>
+<summary>Find a path through a generated maze.</summary>
+
+Iterative DFS carves a perfect maze. A-star searches for a route.
+
+**Evidence** — A terminal visualization runs in pure Java.
+
+**Limits** — A perfect maze has one solution. Search costs depend on the maze.
+
+**Try it** — Run javac *.java and java Main from the source directory.
+
+</details>
+<!-- /atlas:overview -->
+
+**Compare the algorithms.** DFS builds the corridors. A★ searches the resulting maze using path cost and estimated distance. Try a narrow maze, then a wider one, and compare the explored area with the final route.
+
 A terminal-based maze generator and pathfinder written in pure Java — no external libraries required.
 
 ```
